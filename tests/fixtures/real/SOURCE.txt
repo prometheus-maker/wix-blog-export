@@ -1,0 +1,6 @@
+Real public Wix blog feeds and sitemap, fetched read-only with curl -sL on 2026-12-27 (logged out):
+- likecharliesays-blog-feed.xml: https://www.likecharliesays.com/blog-feed.xml (HTTP 200, 20 items, text/xml)
+- gtsdesignstream-blog-feed.xml: https://www.gtsdesignstream.com/blog-feed.xml (HTTP 200, 20 items, categories present)
+- likecharliesays-blog-posts-sitemap.xml: https://www.likecharliesays.com/blog-posts-sitemap.xml (HTTP 200, 246 post URLs)
+Used only as read-only parser fixtures. Copyright stays with the blog owners.
+- blog-rss-feed-app-devsite.xml: saved output of our own Blog RSS Feed: Full-Text app (Wix) from ~/projects/wix/blog-rss-feed/evidence/feed/devsite-feed.xml (HTTP 200, content-type application/rss+xml, access-control-allow-origin: *, 20 items, full HTML in content:encoded).
